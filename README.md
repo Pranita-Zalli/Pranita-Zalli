@@ -1,5 +1,5 @@
 <div align="center">
-<img src="./assests/avatar-ascii.svg" width="420" alt="Animated developer avatar" />
+<img src="./assests/Avatar_Profile.gif" width="420" alt="Animated developer avatar" />
 
 # Pranita Zalli
 
