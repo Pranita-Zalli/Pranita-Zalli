@@ -1,130 +1,64 @@
- <div align="center">
+<div align="center">
+<img src="./assests/avatar-ascii.svg" width="420" alt="Animated developer avatar" />
 
 # Pranita Zalli
 
-### Software Developer | Java | Full-Stack Development | AI Enthusiast
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;size=23&amp;color=C084FC&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Software+Developer;Java+%7C+Full+Stack+Development;Data+Structures+%26+Algorithms" alt="Software Developer | Java | Full Stack Development" />
 
-Building practical applications through code, creativity and continuous learning.
+**B.Tech CSE ’28 · WIT, Solapur**
 
-[![GitHub](https://img.shields.io/badge/GitHub-Pranita--Zalli-181717?style=for-the-badge&logo=github)](https://github.com/Pranita-Zalli)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/pranita-zalli/)
 
 </div>
 
----
+## About me
 
-## About Me
+<img src="./assests/about.svg" width="100%" alt="Pranita Zalli — Java, DSA and full stack development" />
 
-I am a Computer Science and Engineering student interested in software development, Java, full-stack technologies and AI-powered applications.
+I enjoy building practical software and exploring creative web experiences. Java is my primary language for problem solving. I am strengthening DSA and exploring Spring Boot and Java backend development.
 
-I enjoy turning ideas into functional projects, exploring new technologies and improving my problem-solving skills.
+- Applied AI Residency Internship — Capabl India
+- Former Frontend Developer Intern — CodeAlpha
+- Technical Director — LOL Coding Club
+- Preparing for open-source contributions and GSoC 2027
 
-- 🔭 **Currently working on:** AI-powered applications and full-stack projects
-- 🌱 **Currently learning:** Java, Data Structures and Algorithms, React
-- 👯 **Looking to collaborate on:** Software development and AI-based projects
-- 🤔 **Looking for help with:** Building scalable applications and improving problem-solving
-- 💬 **Ask me about:** Java, Python, HTML, CSS, JavaScript and React
-- 📫 **Reach me:** Through [LinkedIn](YOUR_LINKEDIN_URL)
-- 😄 **Pronouns:** She/Her
-- ⚡ **Fun fact:** I enjoy sketching and exploring creative ideas beyond coding.
+## Featured projects
 
----
+<p align="center">
+<a href="https://github.com/Pranita-Zalli/CareerPilot-AI"><img src="./assests/careerpilot.svg" width="48%" alt="CareerPilot AI: AI-powered career assistant" /></a>
+<a href="https://github.com/Pranita-Zalli/SSWP-CO-Blogspot"><img src="./assests/blogspot.svg" width="48%" alt="SSWP CO Blogspot: Collaborative academic resource portal" /></a>
+</p>
 
-## Featured Projects
+<p align="center">
+<a href="https://github.com/Pranita-Zalli/GemVoice-AI-Intelligent-Voice-Assistant"><img src="./assests/gemvoice.svg" width="48%" alt="GemVoice AI: AI-powered voice assistant" /></a>
+<a href="https://github.com/Pranita-Zalli/Interactive-3d-dog-experience"><img src="./assests/dog.svg" width="48%" alt="Interactive 3D Dog: Interactive 3D web experience" /></a>
+</p>
 
-### 01. CareerPilot AI
-An AI-powered career assistance project designed to support job seekers.
+<p align="center">
+<a href="https://github.com/Pranita-Zalli/Thirtysixstudio-inspired"><img src="./assests/studio.svg" width="48%" alt="ThirtySixStudio-inspired: Interactive studio-inspired website" /></a>
+<a href="https://github.com/Pranita-Zalli/CodeAlpha_Music-Player"><img src="./assests/music.svg" width="48%" alt="CodeAlpha Music Player: Frontend internship project" /></a>
+</p>
 
-**Repository:** [View Project](https://github.com/Pranita-Zalli/CareerPilot-AI)
+[CareerPilot AI live demo](https://careerpilotapp.up.railway.app/) · [CodeAlpha Image Gallery](https://github.com/Pranita-Zalli/CodeAlpha_ImageGallery) · [All repositories](https://github.com/Pranita-Zalli?tab=repositories)
 
-### 02. GemVoice AI
-An intelligent voice assistant integrating AI-powered responses and useful utilities.
+## Technical toolbox
 
-**Repository:** [View Project](https://github.com/Pranita-Zalli/GemVoice-AI-Intelligent-Voice-Assistant)
+<img src="./assests/toolbox.svg" width="100%" alt="Languages: Java, JavaScript, Python, PHP. Frontend: HTML, CSS, React, Three.js. Project technologies: TypeScript, Node.js, Express, SQLite, MySQL. Learning Spring Boot." />
 
-### 03. Interactive 3D Dog Experience
-An interactive 3D web experience focused on engaging visuals and user interaction.
+**Core CS:** DSA · OOP · DBMS · Operating Systems · Computer Networks
 
-**Repository:** [View Project](https://github.com/Pranita-Zalli/Interactive-3d-dog-experience)
+**Tools:** Git · GitHub · VS Code · Vite
 
-### 04. ThirtySixStudio-inspired
-A creative web development project inspired by modern interactive studio websites.
-
-**Repository:** [View Project](https://github.com/Pranita-Zalli/Thirtysixstudio-inspired)
-
-### 05. CodeAlpha Internship Projects
-A collection of frontend projects developed during my CodeAlpha internship.
-
-- [Music Player](https://github.com/Pranita-Zalli/CodeAlpha_Music-Player)
-- [Image Gallery](https://github.com/Pranita-Zalli/CodeAlpha_ImageGallery)
-
----
-
-## Tech Stack
-
-**Programming Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-
-**Frontend Development**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-
-**Database & Tools**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
----
-
-## GitHub Statistics
+## GitHub Analytics
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Pranita-Zalli&show_icons=true&include_all_commits=true&rank_icon=github&theme=github_dark&hide_border=true&title_color=58A6FF&icon_color=56D4DD" height="165" alt="GitHub Statistics" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranita-Zalli&layout=compact&langs_count=8&theme=github_dark&hide_border=true&title_color=58A6FF" height="165" alt="Most Used Languages" />
-
+<img src="https://github-readme-stats.vercel.app/api?username=Pranita-Zalli&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" height="165" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pranita-Zalli&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" height="165" alt="Repository languages" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pranita-Zalli&amp;bg_color=0D1117&amp;color=C084FC&amp;line=A855F7&amp;area=true&amp;hide_border=true" width="100%" alt="GitHub contribution activity" />
 </div>
 
----
+## Let's connect
 
-## Contribution Activity
+<a href="https://www.linkedin.com/in/pranita-zalli/"><img src="./assests/connect.svg" width="100%" alt="Connect with Pranita on LinkedIn" /></a>
 
-<div align="center">
-
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Pranita-Zalli&bg_color=0D1117&color=58A6FF&line=56D4DD&point=FFFFFF&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity" />
-
-</div>
-
----
-
----
-
----
-
-<div align="center">
-
-## Let's Connect
-
-Open to meaningful collaborations, software development opportunities, and professional networking.
-
-<a href="https://www.linkedin.com/in/pranita-zalli/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-</a>
-<a href="https://github.com/Pranita-Zalli">
-  <img src="https://img.shields.io/badge/GitHub-Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub projects" />
-</a>
-
-**Pranita Zalli**  
-Java · Full-Stack Development · AI
-
-</div>
+<div align="center">Build. Learn. Code. Deploy. Repeat.</div>
